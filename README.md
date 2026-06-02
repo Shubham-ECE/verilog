@@ -1,4 +1,4 @@
 # verilog
 This includes verilog codes
 <br>
-Author- shubham
+Author- shubham mall 
